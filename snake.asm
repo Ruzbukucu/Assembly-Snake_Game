@@ -7,7 +7,7 @@ extern SetConsoleCursorPosition
 extern ExitProcess
 extern WriteFile
 
-global game_loop
+global start
 
 section .data
     msg db "@"
@@ -21,7 +21,7 @@ section .bss
     written resd 1
 
 section .text
-game_loop:
+start:
     sub rsp, 40
     mov rcx, -11            ; Screen
     call GetStdHandle
